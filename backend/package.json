@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Whiteboard collaboration backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "whiteboard",
+    "collaboration",
+    "socket.io",
+    "yjs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "socket.io-redis": "^5.4.0",
+    "yjs": "^13.6.30",
+    "redis": "^4.0.0"
+  }
+}
